@@ -13,13 +13,13 @@ class UserSeeder extends Seeder
      */
     public function run(): void
     {
-        User::create([
+/*         User::create([
             'name' => 'Nubia Romero',
             'email' => 'nubesita02@gmail.com',
             'avatar' => 'storage/images/photo-perfil.jpg',
             'password'=> Hash::make('lalala123123'),
             'email_verified_at'=>now()
-        ]);
+        ]); */
         User::create([
             'name' => 'Admin',
             'email' => 'admin@gmail.com',
