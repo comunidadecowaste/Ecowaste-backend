@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+	viewBox="0 0 50 50"
+	xml:space="preserve"
+	style="enable-background:new 0 0 50 50;"
+	width="25"
+	height="25">
+
+	<style type="text/css">
+		.icons{
+			display:inline;
+			fill:none;
+			stroke:#7a7a7a;
+			stroke-width:2;
+			stroke-linecap:round;
+			stroke-linejoin:round;
+			stroke-miterlimit:1;
+			}
+	</style>
+
+	<g id="list" class="icons">
+		<line x1="47.3" y1="4.7" x2="14.5" y2="4.7"/>
+		<line x1="47.3" y1="18.2" x2="14.5" y2="18.2"/>
+		<line x1="47.3" y1="31.7" x2="14.5" y2="31.7"/>
+		<line x1="47.3" y1="45.2" x2="14.5" y2="45.2"/>
+
+		<line x1="3.2" y1="4.7" x2="3.2" y2="4.7"/>
+		<line x1="3.2" y1="18.2" x2="3.2" y2="18.2"/>
+		<line x1="3.2" y1="31.7" x2="3.2" y2="31.7"/>
+		<line x1="3.2" y1="45.2" x2="3.2" y2="45.2"/>
+	</g>
+</svg>

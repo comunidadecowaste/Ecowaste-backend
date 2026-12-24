@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+	viewBox="0 0 50 50"
+	xml:space="preserve"
+	style="enable-background:new 0 0 50 50;"
+	width="25"
+	height="25">
+
+	<style type="text/css">
+		.icons{
+			display:inline;
+			fill:none;
+			stroke:#7a7a7a;
+			stroke-width:2;
+			stroke-linecap:round;
+			stroke-linejoin:round;
+			stroke-miterlimit:1;
+			}
+	</style>
+
+<g id="galery" class="icons">
+	<path d="M18.4,22.4H6.3c-2.2,0-4-1.8-4-4V6.3c0-2.2,1.8-4,4-4h12.1c2.2,0,4,1.8,4,4v12.1
+		C22.4,20.6,20.7,22.4,18.4,22.4z"/>
+	<path d="M43.9,22.4H31.7c-2.2,0-4-1.8-4-4V6.3c0-2.2,1.8-4,4-4h12.1c2.2,0,4,1.8,4,4v12.1
+		C47.9,20.6,46.1,22.4,43.9,22.4z"/>
+	<path d="M18.4,47.7H6.3c-2.2,0-4-1.8-4-4V31.6c0-2.2,1.8-4,4-4h12.1c2.2,0,4,1.8,4,4v12.1
+		C22.4,45.9,20.7,47.7,18.4,47.7z"/>
+	<path d="M43.9,47.7H31.7c-2.2,0-4-1.8-4-4V31.6c0-2.2,1.8-4,4-4h12.1c2.2,0,4,1.8,4,4v12.1
+		C47.9,45.9,46.1,47.7,43.9,47.7z"/>
+</g>
+</svg>
