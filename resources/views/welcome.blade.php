@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        {{-- <meta name="viewport" content="width=device-width, initial-scale=1"> --}}
-            <link rel="shortcut icon" href="/assets/favicon.ico" type="image/x-icon">
-        {{--  <link rel="icon" href="{{ asset('favicon.ico') }}" type="image/x-icon"> --}}
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <title>Comunidad Ecowaste</title>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    <title>Ecowaste - Tienda</title>
 
-    <script type="module" crossorigin src="/assets/index-BH7NyaQ9.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BgDj32ti.css">
+    {{-- 👇 CSS de la TIENDA --}}
+    <link rel="stylesheet" href="{{ asset('assets/store/index.css') }}">
+</head>
+<body>
+    <div id="root"></div>
 
-    </head>
-    <body>
-            <div id="root"></div>
-    </body>
+    {{-- 👇 JS de la TIENDA --}}
+    <script type="module" src="{{ asset('assets/store/index.js') }}"></script>
+</body>
 </html>
